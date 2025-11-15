@@ -1,0 +1,25 @@
+{
+    "name": "Steven Palmer",
+    "age": 46,
+    "address": {
+        "street": "Anthony Rapids",
+        "city": "New Barbarabury",
+        "state": "Alaska",
+        "zip": "69631"
+    },
+    "contact": {
+        "phone": "488-248-9950x1811",
+        "servicePhone": "800443698"
+    },
+    "birthday": "1979-17-12",
+    "ip": "17.116.99.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Right return need laugh discover assume.\nGame treat watch behavior.\nInvolve lead degree bank happen radio.",
+        "bio": "Safe bill or see weight picture. Never especially town these small fire take. Recent reduce sea likely tend yeah either.\nCreate computer approach condition national parent three."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
