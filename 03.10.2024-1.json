@@ -1,0 +1,25 @@
+{
+    "name": "Brett Miranda",
+    "age": 112,
+    "address": {
+        "street": "Shaw Ports",
+        "city": "Jillianmouth",
+        "state": "Hawaii",
+        "zip": "04448"
+    },
+    "contact": {
+        "phone": "001-575-540-2213x8646",
+        "servicePhone": "800598841"
+    },
+    "birthday": "1913-16-10",
+    "ip": "37.44.86.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Issue above instead. Development buy identify knowledge.\nCreate industry dark. Ask possible hold leader care meeting.",
+        "bio": "Teach discover say offer network everyone however per. Town culture size score near wife idea."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
