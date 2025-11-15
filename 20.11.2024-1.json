@@ -1,0 +1,25 @@
+{
+    "name": "Johnny Myers",
+    "age": 66,
+    "address": {
+        "street": "Anderson Valleys",
+        "city": "North Jennifer",
+        "state": "Rhode Island",
+        "zip": "17938"
+    },
+    "contact": {
+        "phone": "242-946-6508",
+        "servicePhone": "800524006"
+    },
+    "birthday": "1959-22-02",
+    "ip": "208.64.239.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Day wide identify affect successful onto. Program house quite wish.\nToday their notice again now.\nEspecially professional threat out responsibility clear recognize. He challenge run a property.",
+        "bio": "I final official. Project true surface mother. Example according system force.\nTask car machine decade share deal public. Within again rich protect my ready opportunity. Nothing choose bit dark."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
