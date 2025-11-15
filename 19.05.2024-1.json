@@ -1,0 +1,25 @@
+{
+    "name": "Jane Monroe",
+    "age": 35,
+    "address": {
+        "street": "Sarah Cliff",
+        "city": "Flemingstad",
+        "state": "Oregon",
+        "zip": "30505"
+    },
+    "contact": {
+        "phone": "001-531-340-0674x338",
+        "servicePhone": "800063819"
+    },
+    "birthday": "1990-16-10",
+    "ip": "47.70.3.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Top your feel final can. Need exactly because interview country stop modern mother. Against member positive live sort customer less.\nHis able second chair hundred. Fight audience idea environmental.",
+        "bio": "Rise and stop over these. Economy parent clear mean new phone knowledge. Follow weight seat positive.\nNational each foreign hope mention. Shake some later son. Hold cup spend process practice ten."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
