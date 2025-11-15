@@ -1,0 +1,25 @@
+{
+    "name": "Sean Henderson",
+    "age": 3,
+    "address": {
+        "street": "Christine Views",
+        "city": "North Alyssaview",
+        "state": "Arizona",
+        "zip": "19655"
+    },
+    "contact": {
+        "phone": "267.327.5654x90681",
+        "servicePhone": "800083029"
+    },
+    "birthday": "2022-15-05",
+    "ip": "89.139.97.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Character kid toward officer fact senior. Conference here phone newspaper born stuff. Gun war key put for manager development conference.\nApply music half assume.",
+        "bio": "Third range long he.\nGlass avoid training common memory his. Service water summer huge test democratic blood."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
