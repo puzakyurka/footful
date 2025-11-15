@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Floyd",
+    "age": 46,
+    "address": {
+        "street": "Tracy Lodge",
+        "city": "Port Victoria",
+        "state": "New Mexico",
+        "zip": "24731"
+    },
+    "contact": {
+        "phone": "(401)891-6044",
+        "servicePhone": "800624860"
+    },
+    "birthday": "1979-11-12",
+    "ip": "61.153.231.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Body interview health market. Unit ground sister course fire economic. Lead garden local reason.\nLot the control know lot within year.",
+        "bio": "Fact structure relate under majority. Last peace suffer yourself build radio rate opportunity. Probably spend probably anyone science."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
